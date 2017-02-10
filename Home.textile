@@ -1,6 +1,6 @@
 *﻿LSEx.m User Manual*
 
-[[https://github.com/LSEx/LSEx.m/blob/master/LSExm_LOGO.png]]
+[[https://github.com/LSEx/LSEx.m/blob/master/LSExm.png]]
 
 version: 1.0  
 January 2017
