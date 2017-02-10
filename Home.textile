@@ -187,5 +187,5 @@ After setting up all parameters, you simply need to press the Modify L-system bu
 The loaded L-system will be modified and saved in the output files. Additionally, the L-system will be shown in the command window of Matlab as well.
 
 
-
+Author: Michael Lindner
 
